@@ -1,0 +1,16 @@
+{
+  "entry": [
+    "src/main.jsx",
+    "playwright.config.js",
+    "vitest.config.js",
+    "tests/**/*.{js,jsx}"
+  ],
+  "project": ["src/**/*.{js,jsx}", "tests/**/*.{js,jsx}"],
+  "ignoreDependencies": [
+    "@commitlint/cli",
+    "@commitlint/config-conventional",
+    "@stryker-mutator/core",
+    "@stryker-mutator/vitest-runner",
+    "@testing-library/jest-dom"
+  ]
+}
